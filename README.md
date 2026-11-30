@@ -1,4 +1,4 @@
-# Nexora Pro - Professional Video Editing Suite
+# Framecut - Professional Video Editing Suite
 
 Nexora Pro is an ultra-modern, high-performance desktop video editing suite built on a robust Python architecture. Designed for professional creators, it features a highly optimized, multi-layered cinematic timeline, real-time playback synchronization, and a swift component loading system to minimize lag.
 
